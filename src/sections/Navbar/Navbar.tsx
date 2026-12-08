@@ -1,4 +1,4 @@
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 import BrandMark from '../../components/ui/BrandMark/BrandMark'
 import { navigationLinks } from '../../data/navigation'
 import './Navbar.css'
@@ -7,6 +7,22 @@ function Navbar() {
   const [isMenuOpen, setIsMenuOpen] = useState(false)
 
   const closeMenu = () => setIsMenuOpen(false)
+ useEffect(() => {
+  if (!isMenuOpen) return
+
+  const handleEscape = (event: KeyboardEvent) => {
+    if (event.key === 'Escape') {
+      closeMenu()
+    }
+  }
+
+  document.addEventListener('keydown', handleEscape)
+
+  return () => {
+    document.removeEventListener('keydown', handleEscape)
+  }
+}, [isMenuOpen])
+
 
   return (
     <header className="site-header">
