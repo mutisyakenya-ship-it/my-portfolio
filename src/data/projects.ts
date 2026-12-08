@@ -1,4 +1,3 @@
-
 import type { Project } from '../types/projects'
 
 export const projects: Project[] = [
@@ -9,7 +8,6 @@ export const projects: Project[] = [
       'An AI-powered itinerary generator designed to help users plan personalized trips around Kenya.',
     technologies: ['React', 'TypeScript', 'Vite', 'Firebase', 'Gemini API'],
     liveUrl: 'https://travelgen-ai-ochre.vercel.app/',
-    sourceUrl: 'https://github.com/mutisyakenya-ship-it',
     featured: true,
   },
   {
@@ -17,8 +15,8 @@ export const projects: Project[] = [
     title: 'FundFlow DAO',
     description:
       'A web application concept for managing investment activities, built with a React frontend and an Express backend.',
-    technologies: ['React', 'Vite', 'Express', 'Prisma', 'JWT','Mongo db'],
-    sourceUrl: 'https://github.com/mutisyakenya-ship-it',
+    technologies: ['React', 'Vite', 'Express', 'Prisma', 'JWT', 'Mongo db'],
+    liveUrl: 'https://fundsflow-six.vercel.app/',
     featured: true,
   },
   {

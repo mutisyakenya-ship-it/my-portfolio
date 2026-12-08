@@ -1,4 +1,3 @@
-
 import { useState } from 'react'
 import BrandMark from '../../components/ui/BrandMark/BrandMark'
 import { navigationLinks } from '../../data/navigation'

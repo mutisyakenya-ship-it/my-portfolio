@@ -1,4 +1,3 @@
-
 import './BrandMark.css'
 
 function BrandMark() {

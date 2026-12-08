@@ -1,14 +1,10 @@
-
 :root {
   --content-width: 1200px;
   --section-spacing: clamp(5rem, 10vw, 9rem);
 }
 
 .container {
-  width: min(
-    calc(100% - (var(--page-gutter) * 2)),
-    var(--content-width)
-  );
+  width: min(calc(100% - (var(--page-gutter) * 2)), var(--content-width));
   margin-inline: auto;
 }
 

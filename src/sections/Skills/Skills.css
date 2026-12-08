@@ -1,0 +1,102 @@
+.skills {
+  border-top: 1px solid var(--color-border);
+}
+
+.skills__container {
+  display: flex;
+  flex-direction: column;
+  gap: clamp(3rem, 7vw, 5rem);
+}
+
+.skills__heading {
+  max-width: 760px;
+}
+
+.skills__heading .section-label {
+  margin-bottom: 1.5rem;
+  color: var(--color-primary);
+}
+
+.skills__title {
+  margin: 0;
+  font-family: var(--font-heading);
+  font-size: clamp(2.5rem, 6vw, 5rem);
+  font-weight: 600;
+  letter-spacing: -0.065em;
+  line-height: 1.08;
+}
+
+.skills__title span {
+  color: var(--color-primary);
+}
+
+.skills__description {
+  max-width: 580px;
+  margin-top: 1.5rem;
+  color: var(--color-text-secondary);
+  font-size: 0.95rem;
+  line-height: 1.9;
+}
+
+.skills__grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.25rem;
+}
+
+.skills__category {
+  position: relative;
+  padding: clamp(1.5rem, 3vw, 2rem);
+  border: 1px solid var(--color-border);
+  border-left: 3px solid var(--color-accent);
+  border-radius: 8px;
+  background: var(--color-surface);
+  transition:
+    border-color var(--transition-normal),
+    transform var(--transition-normal);
+}
+
+.skills__category:hover {
+  border-color: var(--color-primary);
+  border-left-color: var(--color-accent);
+  transform: translateY(-3px);
+}
+
+.skills__category h3 {
+  margin: 0 0 1.5rem;
+  color: var(--color-text-primary);
+  font-family: var(--font-heading);
+  font-size: 1.15rem;
+  font-weight: 600;
+}
+
+.skills__category ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.skills__category li {
+  padding: 0.6rem 0.85rem;
+  border: 1px solid var(--color-border);
+  border-radius: 5px;
+  color: var(--color-text-secondary);
+  font-size: 0.85rem;
+  transition:
+    border-color var(--transition-fast),
+    color var(--transition-fast);
+}
+
+.skills__category li:hover {
+  border-color: var(--color-accent);
+  color: var(--color-accent);
+}
+
+@media (max-width: 640px) {
+  .skills__grid {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,4 +1,3 @@
-
 import type { NavLink } from '../types/navigation'
 
 export const navigationLinks: NavLink[] = [
