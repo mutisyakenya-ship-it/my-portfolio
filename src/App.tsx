@@ -1,10 +1,15 @@
+import Navbar from './sections/Navbar/Navbar'
+import Hero from './sections/Hero/Hero'
 
 function App() {
   return (
-    <main>
-      <h1>Ambrose Mutisya</h1>
-      <p>I BUILD. I SOLVE. I SHIP.</p>
-    </main>
+    <>
+      <Navbar />
+
+      <main id="home">
+        <Hero />
+      </main>
+    </>
   )
 }
 
