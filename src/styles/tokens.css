@@ -1,0 +1,29 @@
+:root {
+  /* Brand colors */
+  --color-background: #08090d;
+  --color-primary: #245bff;
+  --color-accent: #c6ff3d;
+
+  /* Text colors */
+  --color-text-primary: #f5f5f5;
+  --color-text-secondary: #a1a1aa;
+  --color-text-muted: #71717a;
+
+  /* Surface colors */
+  --color-surface: #111319;
+  --color-surface-raised: #181b24;
+  --color-border: #272a35;
+
+  /* Typography */
+  --font-heading: 'Space Grotesk', sans-serif;
+  --font-body: 'Inter', sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+
+  /* Layout */
+  --container-width: 1200px;
+  --page-gutter: clamp(1.25rem, 5vw, 5rem);
+
+  /* Motion */
+  --transition-fast: 180ms ease;
+  --transition-normal: 300ms ease;
+}
