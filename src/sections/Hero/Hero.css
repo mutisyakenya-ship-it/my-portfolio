@@ -98,193 +98,48 @@
   color: var(--color-background);
 }
 
-/* Developer workspace */
+
+/* Professional portrait */
 
 .hero__visual {
+  position: relative;
   display: flex;
   min-width: 0;
   align-items: center;
   justify-content: center;
 }
 
-.code-window {
+.hero__portrait-frame {
+  position: relative;
   width: 100%;
-  max-width: 520px;
+  max-width: 480px;
   overflow: hidden;
+  isolation: isolate;
   border: 1px solid var(--color-border);
   border-radius: 12px;
-  background-color: var(--color-surface);
+  background: var(--color-surface);
   box-shadow: 0 24px 80px rgb(0 0 0 / 35%);
 }
 
-.code-window__header {
-  display: flex;
-  min-height: 58px;
-  align-items: center;
-  justify-content: space-between;
-  gap: 1rem;
-  padding-inline: 1.25rem;
-  border-bottom: 1px solid var(--color-border);
-  background-color: var(--color-surface-raised);
+.hero__portrait-frame::before {
+  position: absolute;
+  z-index: 1;
+  inset: 0;
+  border: 1px solid rgb(36 91 255 / 25%);
+  border-radius: inherit;
+  content: '';
+  pointer-events: none;
 }
 
-.code-window__dots {
-  display: flex;
-  gap: 7px;
+.hero__portrait {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  object-position: center 35%;
 }
-
-.code-window__dots span {
-  width: 9px;
-  height: 9px;
-  border-radius: 50%;
-  background-color: var(--color-text-muted);
-}
-
-.code-window__dots span:first-child {
-  background-color: #ff6259;
-}
-
-.code-window__dots span:nth-child(2) {
-  background-color: #ffbd2e;
-}
-
-.code-window__dots span:nth-child(3) {
-  background-color: var(--color-accent);
-}
-
-.code-window__filename,
-.code-window__status,
-.code-window__footer,
-.terminal__heading {
-  font-family: var(--font-mono);
-  font-size: 0.7rem;
-}
-
-.code-window__filename {
-  color: var(--color-text-secondary);
-}
-
-.code-window__status {
-  color: var(--color-accent);
-}
-
-.code-window__editor {
-  display: grid;
-  gap: 1rem;
-  padding: 2rem 1.25rem;
-  overflow-x: auto;
-}
-
-.code-line {
-  display: flex;
-  column-gap: 0.25rem;
-  min-width: max-content;
-  align-items: center;
-  color: var(--color-text-primary);
-  font-family: var(--font-mono);
-  font-size: clamp(0.68rem, 1vw, 0.82rem);
-  line-height: 1.6;
-}
-
-.code-line__number {
-  width: 2rem;
-  margin-right: 1rem;
-  color: var(--color-text-muted);
-  text-align: right;
-  user-select: none;
-}
-
-.code-keyword {
-  color: var(--color-primary);
-}
-
-.code-variable {
-  color: var(--color-accent);
-}
-
-.code-property {
-  color: #79b8ff;
-}
-
-.code-string {
-  color: #b5e890;
-}
-
-.code-indent {
-  width: 1.5rem;
-  flex: 0 0 auto;
-}
-
-.code-line--spaced {
-  margin-top: 0.5rem;
-}
-
-.code-comment {
-  color: var(--color-text-muted);
-}
-
-.code-window__terminal {
-  padding: 1.25rem;
-  border-top: 1px solid var(--color-border);
-  background-color: #0b0d12;
-}
-
-.terminal__heading {
-  display: flex;
-  justify-content: space-between;
-  margin-bottom: 1.25rem;
-  color: var(--color-text-muted);
-  letter-spacing: 0.08em;
-}
-
-.code-window__terminal p {
-  margin: 0;
-  color: var(--color-text-secondary);
-  font-family: var(--font-mono);
-  font-size: 0.8rem;
-}
-
-.terminal__prompt {
-  margin-right: 0.5rem;
-  color: var(--color-accent);
-}
-
-.terminal__result {
-  display: flex;
-  align-items: center;
-  gap: 0.6rem;
-  margin-top: 1rem;
-  color: var(--color-accent);
-  font-family: var(--font-mono);
-  font-size: 0.75rem;
-  font-weight: 600;
-  letter-spacing: 0.08em;
-}
-
-.terminal__indicator {
-  width: 8px;
-  height: 8px;
-  border-radius: 50%;
-  background-color: var(--color-accent);
-  box-shadow: 0 0 12px rgb(198 255 61 / 55%);
-}
-
-.code-window__footer {
-  display: flex;
-  justify-content: space-between;
-  gap: 1rem;
-  padding: 1rem 1.25rem;
-  border-top: 1px solid var(--color-border);
-  color: var(--color-text-muted);
-  letter-spacing: 0.08em;
-}
-
-.code-window__footer span:last-child {
-  color: var(--color-accent);
-}
-
 /* Responsive layout */
-
 @media (max-width: 760px) {
   .hero {
     min-height: auto;
@@ -316,13 +171,5 @@
 
   .hero__button {
     width: 100%;
-  }
-
-  .code-window__header {
-    padding-inline: 0.85rem;
-  }
-
-  .code-window__editor {
-    padding-inline: 0.85rem;
   }
 }

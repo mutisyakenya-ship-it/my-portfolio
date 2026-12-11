@@ -1,3 +1,5 @@
+
+import portrait from '../../assets/my-portrait.png'
 import './Hero.css'
 
 function Hero() {
@@ -5,7 +7,7 @@ function Hero() {
     <section className="hero section" aria-labelledby="hero-title">
       <div className="hero__container container">
         <div className="hero__content">
-          <p className="hero__eyebrow">Junior Software Engineer</p>
+          <p className="hero__eyebrow">Software Engineer</p>
 
           <h1 className="hero__title" id="hero-title">
             I BUILD.
@@ -31,86 +33,16 @@ function Hero() {
           </div>
         </div>
 
-        <div className="hero__visual" aria-hidden="true">
-          <div className="code-window">
-            <div className="code-window__header">
-              <div className="code-window__dots">
-                <span />
-                <span />
-                <span />
-              </div>
-
-              <span className="code-window__filename">developer.ts</span>
-
-              <span className="code-window__status">ONLINE</span>
-            </div>
-
-            <div className="code-window__editor">
-              <div className="code-line">
-                <span className="code-line__number">01</span>
-                <span className="code-keyword">const</span>
-                <span className="code-variable"> developer</span>
-                <span> = {'{'}</span>
-              </div>
-
-              <div className="code-line">
-                <span className="code-line__number">02</span>
-                <span className="code-indent" />
-                <span className="code-property">name</span>
-                <span>: </span>
-                <span className="code-string">'Ambrose Mutisya'</span>
-                <span>,</span>
-              </div>
-
-              <div className="code-line">
-                <span className="code-line__number">03</span>
-                <span className="code-indent" />
-                <span className="code-property">role</span>
-                <span>: </span>
-                <span className="code-string">'Software Engineer'</span>
-                <span>,</span>
-              </div>
-
-              <div className="code-line">
-                <span className="code-line__number">04</span>
-                <span className="code-indent" />
-                <span className="code-property">focus</span>
-                <span>: </span>
-                <span className="code-string">'Building solutions'</span>
-                <span>,</span>
-              </div>
-
-              <div className="code-line">
-                <span className="code-line__number">05</span>
-                <span>{'}'}</span>
-              </div>
-
-              <div className="code-line code-line--spaced">
-                <span className="code-line__number">06</span>
-                <span className="code-comment">// Turning ideas into working software.</span>
-              </div>
-            </div>
-
-            <div className="code-window__terminal">
-              <div className="terminal__heading">
-                <span>TERMINAL</span>
-                <span>BUILD STATUS</span>
-              </div>
-
-              <p>
-                <span className="terminal__prompt">$</span> npm run build
-              </p>
-
-              <div className="terminal__result">
-                <span className="terminal__indicator" />
-                READY TO SHIP
-              </div>
-            </div>
-
-            <div className="code-window__footer">
-              <span>AM / ENGINEERING</span>
-              <span>I SHIP IT.</span>
-            </div>
+        <div className="hero__visual">
+          <div className="hero__portrait-frame">
+            <img
+              className="hero__portrait"
+              src={portrait}
+              alt="Portrait of Ambrose Mutisya wearing a cream jacket."
+              width="1248"
+              height="1200"
+              fetchPriority="high"
+            />
           </div>
         </div>
       </div>
