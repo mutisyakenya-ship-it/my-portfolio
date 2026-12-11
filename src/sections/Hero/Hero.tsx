@@ -1,5 +1,3 @@
-
-import portrait from '../../assets/my-portrait.png'
 import './Hero.css'
 
 function Hero() {
@@ -37,10 +35,10 @@ function Hero() {
           <div className="hero__portrait-frame">
             <img
               className="hero__portrait"
-              src={portrait}
+              src={`${import.meta.env.BASE_URL}hero-portrait.webp`}
               alt="Portrait of Ambrose Mutisya wearing a cream jacket."
-              width="1248"
-              height="1200"
+              width="1000"
+              height="962"
               fetchPriority="high"
             />
           </div>
